@@ -1,0 +1,5 @@
+{
+  "api_key": "initial_key_123",
+  "max_retries": 3,
+  "timeout_ms": 5000
+}
